@@ -234,3 +234,5 @@
 2026-11-30 13:10:53 COMMAND approve T15f05 -> training trade T15f05 opened
 2026-11-30 13:13:01 [crude] OPENED CT3eea9 (training) exp 2026-12-16 credit Rs 1,980 worst case Rs 5,020
 2026-11-30 13:13:01 COMMAND approve CT3eea9 -> crude training trade CT3eea9 opened
+2026-11-30 14:06:37 [crude] CLOSED CT2ebdb (manual flatten) pnl 1,461
+2026-11-30 14:06:37 COMMAND flatten CT2ebdb -> 1 crude position(s) closed
