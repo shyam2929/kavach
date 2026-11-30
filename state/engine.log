@@ -226,3 +226,9 @@
 2026-11-30 10:00:58 [crude] main: no proposal (stress: crude -22.5% below 20-day high)
 2026-11-30 10:00:58 [crude] PROPOSAL CT3eea9 (training) exp 2026-12-16 credit Rs 2,024 worst case Rs 4,976 [stress: crude -22.5% below 20-day high]
 2026-11-30 12:01:09 [crude] main: no proposal (stress: crude -14.6% below 20-day high)
+2026-11-30 13:10:54 FILLED BUY 1x P25200 @ 54.03
+2026-11-30 13:10:55 FILLED BUY 1x C26550 @ 62.75
+2026-11-30 13:10:55 FILLED SELL 1x P25900 @ 233.50
+2026-11-30 13:10:56 FILLED SELL 1x C25900 @ 293.76
+2026-11-30 13:10:53 TRAINING OPENED T15f05 fly_1.0_hold exp 2026-12-08 credit Rs 26,681 worst case Rs 18,819 [no premium (IV 15.3 < RV fcst 15.7)]
+2026-11-30 13:10:53 COMMAND approve T15f05 -> training trade T15f05 opened
