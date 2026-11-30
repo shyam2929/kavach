@@ -236,3 +236,4 @@
 2026-11-30 13:13:01 COMMAND approve CT3eea9 -> crude training trade CT3eea9 opened
 2026-11-30 14:06:37 [crude] CLOSED CT2ebdb (manual flatten) pnl 1,461
 2026-11-30 14:06:37 COMMAND flatten CT2ebdb -> 1 crude position(s) closed
+2026-11-30 17:31:16 [crude] main: no proposal (stress: crude -15.4% below 20-day high)
