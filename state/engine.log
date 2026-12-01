@@ -243,3 +243,4 @@
 2026-12-01 14:30:44 training proposal T6c7fd expired unapproved
 2026-12-01 15:11:29 TRAINING CLOSED T29839 (expiry close) pnl 7,687
 2026-12-01 15:11:29 TRAINING CLOSED T82ead (expiry close) pnl 6,535
+2026-12-01 17:34:56 command channel error: RemoteDisconnected('Remote end closed connection without response')
