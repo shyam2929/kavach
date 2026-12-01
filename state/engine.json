@@ -2,7 +2,7 @@
  "entered_cycle": null,
  "paused": false,
  "pending": null,
- "last_step": "2026-12-01T14:28:42+05:30",
+ "last_step": "2026-12-01T14:30:44+05:30",
  "last_signal": {
   "asof": "2026-12-01",
   "rv_fcst": 14.669319141331844,
@@ -18,73 +18,6 @@
  "last_iv": null,
  "strategy": "fly_1.0_hold",
  "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
- "data_pending": {
-  "id": "T6c7fd",
-  "kind": "training",
-  "created": "2026-12-01T09:45+05:30",
-  "valid_until": "2026-12-01T14:30",
-  "expiry": "2026-12-08",
-  "td_left": 5,
-  "strategy": "fly_1.0_hold",
-  "lots": 1,
-  "spot": 26028.400390625,
-  "atm_iv": 0.15522179747034853,
-  "credit": 24930.75,
-  "max_loss": 17319.250000000116,
-  "take_profit": 0.8,
-  "stop": 1.01,
-  "gate_open": false,
-  "gate_reason": "no premium (IV 15.5 < RV fcst 15.7)",
-  "signal": {
-   "asof": "2026-11-27",
-   "rv_fcst": 15.74797663576012,
-   "stress": false,
-   "vix": 16.549999237060547,
-   "vix_ch5": 0.026945820648625052,
-   "ret5": 0.0036344215157271265,
-   "dd20": -0.010713005128551889,
-   "spot_close": 25607.19921875,
-   "atm_iv": 0.1819852014970105,
-   "spot": 25884.5
-  },
-  "legs": [
-   {
-    "cp": "P",
-    "strike": 25450.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 65.0,
-    "bid": 64.5452602751256,
-    "ask": 65.1939563582927
-   },
-   {
-    "cp": "C",
-    "strike": 26700.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 44.55,
-    "bid": 44.21456895000203,
-    "ask": 44.71456895000203
-   },
-   {
-    "cp": "P",
-    "strike": 26050.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 242.3,
-    "bid": 241.48246162162485,
-    "ask": 243.9094210349075
-   },
-   {
-    "cp": "C",
-    "strike": 26050.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 250.8,
-    "bid": 249.9538648346716,
-    "ask": 252.46596397873867
-   }
-  ]
- },
- "data_last_day": "2026-11-30"
+ "data_pending": null,
+ "data_last_day": "2026-12-01"
 }
