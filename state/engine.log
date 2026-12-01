@@ -241,3 +241,5 @@
 2026-12-01 10:01:32 [crude] main: no proposal (no options expiry 12-30 trading days out)
 2026-12-01 10:01:32 [crude] PROPOSAL CTb430d (training) exp 2026-12-16 credit Rs 1,952 worst case Rs 4,548 [stress: crude -16.7% below 20-day high]
 2026-12-01 14:30:44 training proposal T6c7fd expired unapproved
+2026-12-01 15:11:29 TRAINING CLOSED T29839 (expiry close) pnl 7,687
+2026-12-01 15:11:29 TRAINING CLOSED T82ead (expiry close) pnl 6,535
