@@ -2,13 +2,6 @@
  {
   "ts": "2026-11-18T14:59:59+05:30",
   "cmd": "approve",
-  "arg": "b524dc",
-  "result": "governor blocked at approval: ['outside entry window 09:45-14:30']",
-  "issue": 11
- },
- {
-  "ts": "2026-11-18T14:59:59+05:30",
-  "cmd": "approve",
   "arg": "CT55a49",
   "result": "crude training trade CT55a49 opened",
   "issue": 12
@@ -103,5 +96,12 @@
   "arg": "CT2ebdb",
   "result": "1 crude position(s) closed",
   "issue": 25
+ },
+ {
+  "ts": "2026-12-01T21:32:46+05:30",
+  "cmd": "approve",
+  "arg": "CTb430d",
+  "result": "crude training trade CTb430d opened",
+  "issue": 26
  }
 ]
