@@ -246,3 +246,4 @@
 2026-12-01 17:34:56 command channel error: RemoteDisconnected('Remote end closed connection without response')
 2026-12-01 21:32:46 [crude] OPENED CTb430d (training) exp 2026-12-16 credit Rs 2,170 worst case Rs 4,330
 2026-12-01 21:32:46 COMMAND approve CTb430d -> crude training trade CTb430d opened
+2026-12-02 09:00:05 [crude] CLOSED CTc8975 (target) pnl 1,803
