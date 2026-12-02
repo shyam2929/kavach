@@ -820,7 +820,7 @@
   "stress": false,
   "stress_reasons": []
  },
- "last_step": "2026-12-02T15:55:30+05:30",
+ "last_step": "2026-12-02T15:57:33+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
