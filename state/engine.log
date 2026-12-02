@@ -275,3 +275,5 @@
 2026-12-02 09:40:58 training: no proposal (outside entry window 09:45-14:30)
 2026-12-02 09:43:01 no trade: no edge: ATM IV 15.3 < forecast RV 16.6
 2026-12-02 09:43:01 training: no proposal (outside entry window 09:45-14:30)
+2026-12-02 09:45:03 no trade: no edge: ATM IV 15.3 < forecast RV 16.6
+2026-12-02 09:45:03 TRAINING PROPOSAL T4d523 fly_1.0_hold exp 2026-12-08 credit Rs 21,950 worst case Rs 13,800 [no premium (IV 15.3 < RV fcst 16.6)]

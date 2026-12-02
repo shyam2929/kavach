@@ -2,7 +2,7 @@
  "entered_cycle": null,
  "paused": false,
  "pending": null,
- "last_step": "2026-12-02T09:43:01+05:30",
+ "last_step": "2026-12-02T09:45:03+05:30",
  "last_signal": {
   "asof": "2026-11-30",
   "rv_fcst": 16.57940982541813,
@@ -12,12 +12,79 @@
   "ret5": 0.013472520338659422,
   "dd20": 0.0,
   "spot_close": 26150.55078125,
-  "atm_iv": 0.15321117835654835,
-  "spot": 25647.25
+  "atm_iv": 0.15253760677382364,
+  "spot": 25656.69921875
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
- "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
- "data_pending": null,
+ "last_reason": "no trade: no edge: ATM IV 15.3 < forecast RV 16.6",
+ "data_pending": {
+  "id": "T4d523",
+  "kind": "training",
+  "created": "2026-12-02T09:45+05:30",
+  "valid_until": "2026-12-02T14:30",
+  "expiry": "2026-12-08",
+  "td_left": 4,
+  "strategy": "fly_1.0_hold",
+  "lots": 1,
+  "spot": 25656.69921875,
+  "atm_iv": 0.15253760677382364,
+  "credit": 21950.5,
+  "max_loss": 13799.500000000058,
+  "take_profit": 0.8,
+  "stop": 1.01,
+  "gate_open": false,
+  "gate_reason": "no premium (IV 15.3 < RV fcst 16.6)",
+  "signal": {
+   "asof": "2026-11-30",
+   "rv_fcst": 16.57940982541813,
+   "stress": false,
+   "vix": 16.15999984741211,
+   "vix_ch5": -0.06932284186381077,
+   "ret5": 0.013472520338659422,
+   "dd20": 0.0,
+   "spot_close": 26150.55078125,
+   "atm_iv": 0.15253760677382364,
+   "spot": 25656.69921875
+  },
+  "legs": [
+   {
+    "cp": "P",
+    "strike": 25150.0,
+    "side": "BUY",
+    "lots": 1,
+    "limit": 58.9,
+    "bid": 58.50971019144794,
+    "ask": 59.0977474798042
+   },
+   {
+    "cp": "C",
+    "strike": 26250.0,
+    "side": "BUY",
+    "lots": 1,
+    "limit": 39.25,
+    "bid": 38.88458030198428,
+    "ask": 39.38458030198428
+   },
+   {
+    "cp": "P",
+    "strike": 25700.0,
+    "side": "SELL",
+    "lots": 1,
+    "limit": 227.1,
+    "bid": 226.30537579905123,
+    "ask": 228.57980168647887
+   },
+   {
+    "cp": "C",
+    "strike": 25700.0,
+    "side": "SELL",
+    "lots": 1,
+    "limit": 208.75,
+    "bid": 208.0622960618518,
+    "ask": 210.15337441423222
+   }
+  ]
+ },
  "data_last_day": "2026-12-01"
 }
