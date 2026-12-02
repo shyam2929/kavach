@@ -2,7 +2,7 @@
  "entered_cycle": null,
  "paused": false,
  "pending": null,
- "last_step": "2026-12-02T11:41:22+05:30",
+ "last_step": "2026-12-02T11:43:24+05:30",
  "last_signal": {
   "asof": "2026-11-30",
   "rv_fcst": 16.57940982541813,
@@ -12,8 +12,8 @@
   "ret5": 0.013472520338659422,
   "dd20": 0.0,
   "spot_close": 26150.55078125,
-  "atm_iv": 0.15835409994727606,
-  "spot": 25610.849609375
+  "atm_iv": 0.15796801234857222,
+  "spot": 25620.349609375
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
