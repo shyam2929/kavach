@@ -2,3 +2,4 @@ closed,opened,id,book,expiry,td_left_at_entry,credit,max_loss,pnl,reason,gate_op
 2026-11-30T09:00+05:30,2026-11-11T17:52+05:30,CT77abd,training,2026-12-16,25,4037.04,7962.96,2496.92,target,False,stress: crude -17.5% below 20-day high,0.529,8171.7,paper
 2026-11-30T14:06+05:30,2026-11-13T21:01+05:30,CT2ebdb,training,2026-12-16,23,3448.49,8051.51,1461.21,manual flatten,False,stress: crude -16.4% below 20-day high,0.5146,8279.0,paper
 2026-12-02T09:00+05:30,2026-11-17T18:16+05:30,CTc8975,training,2026-12-16,21,2981.88,7018.12,1803.27,target,False,stress: crude -19.1% below 20-day high,0.4914,7960.7,paper
+2026-12-02T11:08+05:30,2026-11-16T19:29+05:30,CT6db07,training,2026-12-16,22,3150.46,7849.54,1891.56,target,False,stress: crude -15.9% below 20-day high,0.4986,8321.8,paper
