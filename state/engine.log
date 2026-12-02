@@ -279,3 +279,4 @@
 2026-12-02 09:45:03 TRAINING PROPOSAL T4d523 fly_1.0_hold exp 2026-12-08 credit Rs 21,950 worst case Rs 13,800 [no premium (IV 15.3 < RV fcst 16.6)]
 2026-12-02 10:01:22 no trade: no edge: ATM IV 15.2 < forecast RV 16.6
 2026-12-02 10:01:22 [crude] PROPOSAL CT4f4e5 (training) exp 2026-12-16 credit Rs 1,906 worst case Rs 4,594 [stress: crude -12.0% below 20-day high]
+2026-12-02 10:05:28 no trade: no edge: ATM IV 15.3 < forecast RV 16.6
