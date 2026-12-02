@@ -247,3 +247,5 @@
 2026-12-01 21:32:46 [crude] OPENED CTb430d (training) exp 2026-12-16 credit Rs 2,170 worst case Rs 4,330
 2026-12-01 21:32:46 COMMAND approve CTb430d -> crude training trade CTb430d opened
 2026-12-02 09:00:05 [crude] CLOSED CTc8975 (target) pnl 1,803
+2026-12-02 09:16:25 no trade: no edge: ATM IV 15.0 < forecast RV 16.6
+2026-12-02 09:16:25 training: no proposal (outside entry window 09:45-14:30)
