@@ -333,3 +333,4 @@
 2026-12-03 16:01:41 COMMAND approve Cebd2b -> crude main trade Cebd2b opened
 2026-12-04 09:00:06 [crude] CLOSED CTb6db5 (target) pnl 1,868
 2026-12-04 09:00:06 [crude] CLOSED CTad789 (target) pnl 1,926
+2026-12-04 09:45:18 TRAINING PROPOSAL Tb5a88 fly_1.0_hold exp 2026-12-08 credit Rs 16,624 worst case Rs 12,626 [no premium (IV 14.6 < RV fcst 15.6)]
