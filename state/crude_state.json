@@ -665,7 +665,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": -149.82367111888743,
+   "last_mtm": -147.5333759238348,
    "lots": 1
   }
  ],
@@ -688,7 +688,7 @@
    "crude -10.7% below 20-day high"
   ]
  },
- "last_step": "2026-12-04T22:00:23+05:30",
+ "last_step": "2026-12-04T22:02:26+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
