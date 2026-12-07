@@ -333,7 +333,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": 1.0774337051919929,
+   "last_mtm": -0.2928667425276217,
    "lots": 1
   }
  ],
@@ -354,7 +354,7 @@
   "stress": false,
   "stress_reasons": []
  },
- "last_step": "2026-12-07T22:11:40+05:30",
+ "last_step": "2026-12-07T22:13:44+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
