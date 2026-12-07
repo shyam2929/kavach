@@ -84,7 +84,7 @@
    "credit": 2490.5398225336517,
    "max_loss": 6009.460177466368,
    "tp_rs": 1494.323893520191,
-   "last_mtm": 985.3011968450672,
+   "last_mtm": 924.6594259482403,
    "lots": 1
   },
   {
@@ -167,173 +167,7 @@
    "credit": 2399.0954111045867,
    "max_loss": 5600.904588895421,
    "tp_rs": 1439.457246662752,
-   "last_mtm": 1013.2650477674393,
-   "lots": 1
-  },
-  {
-   "id": "CT3aaee",
-   "book": "training",
-   "expiry": "2026-12-16",
-   "td_left": 14,
-   "strategy": "crude condor 0.6/1.5 sigma",
-   "spot": 7798.59346240235,
-   "atm_iv": 0.4871243927165238,
-   "gate_open": false,
-   "gate_reason": "stress: crude -21.3% below 20-day high",
-   "opened": "2026-11-26T15:19+05:30",
-   "fills": [
-    {
-     "leg": {
-      "cp": "P",
-      "strike": 6450.0,
-      "expiry": "2026-12-16",
-      "side": "BUY",
-      "lots": 1,
-      "limit_price": 24.9,
-      "bid": 22.84866746139163,
-      "ask": 24.84866746139163,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-6450-P",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 24.84866746139163
-    },
-    {
-     "leg": {
-      "cp": "C",
-      "strike": 9150.0,
-      "expiry": "2026-12-16",
-      "side": "BUY",
-      "lots": 1,
-      "limit_price": 30.2,
-      "bid": 28.184685127656017,
-      "ask": 30.184685127656017,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-9150-C",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 30.184685127656017
-    },
-    {
-     "leg": {
-      "cp": "P",
-      "strike": 7250.0,
-      "expiry": "2026-12-16",
-      "side": "SELL",
-      "lots": 1,
-      "limit_price": 136.1,
-      "bid": 136.1506308817802,
-      "ask": 140.29735060406793,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-7250-P",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 136.1506308817802
-    },
-    {
-     "leg": {
-      "cp": "C",
-      "strike": 8350.0,
-      "expiry": "2026-12-16",
-      "side": "SELL",
-      "lots": 1,
-      "limit_price": 144.3,
-      "bid": 144.38253017767605,
-      "ask": 148.77996764501646,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-8350-C",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 144.38253017767605
-    }
-   ],
-   "credit": 2254.998084704086,
-   "max_loss": 5745.001915295921,
-   "tp_rs": 1352.9988508224517,
-   "last_mtm": 1135.9369585704628,
-   "lots": 1
-  },
-  {
-   "id": "CTccfd8",
-   "book": "training",
-   "expiry": "2026-12-16",
-   "td_left": 13,
-   "strategy": "crude condor 0.6/1.5 sigma",
-   "spot": 7822.990463713068,
-   "atm_iv": 0.4740377127452276,
-   "gate_open": false,
-   "gate_reason": "stress: crude -19.9% below 20-day high",
-   "opened": "2026-11-27T10:11+05:30",
-   "fills": [
-    {
-     "leg": {
-      "cp": "P",
-      "strike": 6550.0,
-      "expiry": "2026-12-16",
-      "side": "BUY",
-      "lots": 1,
-      "limit_price": 27.5,
-      "bid": 25.46957016157485,
-      "ask": 27.46957016157485,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-6550-P",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 27.46957016157485
-    },
-    {
-     "leg": {
-      "cp": "C",
-      "strike": 9100.0,
-      "expiry": "2026-12-16",
-      "side": "BUY",
-      "lots": 1,
-      "limit_price": 32.3,
-      "bid": 30.217642474594605,
-      "ask": 32.217642474594605,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-9100-C",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 32.217642474594605
-    },
-    {
-     "leg": {
-      "cp": "P",
-      "strike": 7300.0,
-      "expiry": "2026-12-16",
-      "side": "SELL",
-      "lots": 1,
-      "limit_price": 137.1,
-      "bid": 137.14590055437012,
-      "ask": 141.32293305856413,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-7300-P",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 137.14590055437012
-    },
-    {
-     "leg": {
-      "cp": "C",
-      "strike": 8350.0,
-      "expiry": "2026-12-16",
-      "side": "SELL",
-      "lots": 1,
-      "limit_price": 143.7,
-      "bid": 143.72537331343915,
-      "ask": 148.10279585090427,
-      "security_id": "SYN-CRUDEOILM-2026-12-16-8350-C",
-      "underlying": "CRUDEOILM",
-      "lot_size": 10
-     },
-     "price": 143.72537331343915
-    }
-   ],
-   "credit": 2211.840612316398,
-   "max_loss": 5288.159387683605,
-   "tp_rs": 1327.104367389839,
-   "last_mtm": 1006.798874066724,
+   "last_mtm": 1010.5655646916158,
    "lots": 1
   },
   {
@@ -416,7 +250,7 @@
    "credit": 1980.0899640946263,
    "max_loss": 5019.9100359053755,
    "tp_rs": 1188.0539784567757,
-   "last_mtm": 560.4901716060092,
+   "last_mtm": 928.4177828407467,
    "lots": 1
   },
   {
@@ -499,7 +333,7 @@
    "credit": 2169.59717265169,
    "max_loss": 4330.40282734832,
    "tp_rs": 1301.758303591014,
-   "last_mtm": 704.221389920846,
+   "last_mtm": 918.5619951892584,
    "lots": 1
   },
   {
@@ -582,7 +416,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -374.1623482684371,
+   "last_mtm": 220.51297108147855,
    "lots": 1
   },
   {
@@ -665,7 +499,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": -110.8455042549574,
+   "last_mtm": 202.208077956073,
    "lots": 1
   }
  ],
@@ -688,7 +522,7 @@
    "crude -10.6% below 20-day high"
   ]
  },
- "last_step": "2026-12-07T08:58:03+05:30",
+ "last_step": "2026-12-07T09:00:07+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
