@@ -1,6 +1,59 @@
 {
  "pending": {
-  "training": null,
+  "training": {
+   "id": "CT3ebee",
+   "book": "training",
+   "created": "2026-12-08T10:00+05:30",
+   "valid_until": "2026-12-08T22:00",
+   "expiry": "2026-12-16",
+   "td_left": 6,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "lots": 1,
+   "spot": 7514.832603475952,
+   "atm_iv": 0.39621307737305655,
+   "credit": 1206.0,
+   "max_loss": 2794.0,
+   "gate_open": true,
+   "gate_reason": "gates open",
+   "legs": [
+    {
+     "cp": "P",
+     "strike": 6850.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 18.8,
+     "bid": 17.485760033290646,
+     "ask": 19.485760033290646
+    },
+    {
+     "cp": "C",
+     "strike": 8200.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 13.7,
+     "bid": 12.34763236222532,
+     "ask": 14.34763236222532
+    },
+    {
+     "cp": "P",
+     "strike": 7250.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 81.0,
+     "bid": 80.1565033504383,
+     "ask": 82.59781817329429
+    },
+    {
+     "cp": "C",
+     "strike": 7800.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 72.1,
+     "bid": 71.42233132321887,
+     "ask": 73.5976307543829
+    }
+   ]
+  },
   "main": null
  },
  "positions": [
@@ -84,7 +137,7 @@
    "credit": 1980.0899640946263,
    "max_loss": 5019.9100359053755,
    "tp_rs": 1188.0539784567757,
-   "last_mtm": 808.4388631733304,
+   "last_mtm": 798.4912306927807,
    "lots": 1
   },
   {
@@ -167,7 +220,7 @@
    "credit": 2169.59717265169,
    "max_loss": 4330.40282734832,
    "tp_rs": 1301.758303591014,
-   "last_mtm": 1183.4424506804276,
+   "last_mtm": 1178.4103415199443,
    "lots": 1
   },
   {
@@ -250,7 +303,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -742.3613960600425,
+   "last_mtm": -761.437458693133,
    "lots": 1
   },
   {
@@ -333,7 +386,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": -102.74238804825154,
+   "last_mtm": -111.39540839553342,
    "lots": 1
   }
  ],
@@ -354,7 +407,7 @@
   "stress": false,
   "stress_reasons": []
  },
- "last_step": "2026-12-08T09:58:18+05:30",
+ "last_step": "2026-12-08T10:00:22+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
