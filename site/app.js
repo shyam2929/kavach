@@ -93,15 +93,21 @@
     }
     if (s.halted) b.push(`<div class="banner bad"><b>HALTED</b><span>${esc(s.halt_reason)}. No new entries until you reset the halt (Controls → human-only).</span></div>`);
     if (s.paused) b.push(`<div class="banner warn"><b>Paused</b><span>New entries are paused. Open positions are still managed.</span></div>`);
-    if (s.training && s.training.pending) b.push(`<div class="banner info"><b>Trade to accept</b><span>Training trade ${esc(s.training.pending.id)}: ${esc(s.training.pending.strategy)} ×1, expiry ${esc(s.training.pending.expiry)}, worst case ${inr(s.training.pending.max_loss)}. See the Training book below.</span></div>`);
+    if (s.training && s.training.pending) { const tp = s.training.pending; b.push(`<div class="banner info"><b>Today's Nifty trade · training</b><span>${esc(tp.id)}: ${esc(tp.strategy)} ×1, expiry ${esc(tp.expiry)}, worst case ${inr(tp.max_loss)}, valid until ${esc((tp.valid_until || "").slice(11))} IST. Counts in the training book because ${esc(tp.gate_open ? "the main book isn't taking a new position today" : tp.gate_reason)}. See the Training book below.</span></div>`); }
     if (s.crude && s.crude.pending) for (const [bk, p] of Object.entries(s.crude.pending)) b.push(`<div class="banner info"><b>Crude trade to accept</b><span>${bk === "main" ? "Main" : "Training"} ${esc(p.id)}: condor ×1 Mini lot, options expiry ${esc(p.expiry)}, worst case ${inr(p.max_loss)}. See the Crude section.</span></div>`);
-    if (s.pending) b.push(`<div class="banner info"><b>Proposal waiting</b><span>${esc(s.pending.strategy)} ×${s.pending.lots}, worst case ${inr(s.pending.max_loss)}. Review below.</span></div>`);
+    if (s.pending) b.push(`<div class="banner info"><b>Today's Nifty trade · main book</b><span>${esc(s.pending.id)}: ${esc(s.pending.strategy)} ×${s.pending.lots}, worst case ${inr(s.pending.max_loss)}, valid until ${esc((s.pending.valid_until || "").slice(11) || "45 min")} IST. Gates are open, so this one counts toward the 20 main-book trades and the top cards. Review below.</span></div>`);
     if (s.quotes === "synthetic") b.push(`<div class="banner warn"><b>Synthetic quotes</b><span>Option prices are modelled from Nifty and VIX. Add the <code>UPSTOX_ANALYTICS_TOKEN</code> repository secret to paper-trade on real Upstox quotes (see README).</span></div>`);
     $("#banners").innerHTML = b.join("");
 
     const eqChg = s.equity - s.capital_base;
+    const tr = s.training || {}, cr = s.crude || {};
+    const crudeReal = [...((cr.journals || {}).main || []), ...((cr.journals || {}).training || [])].reduce((a, r) => a + (+r.pnl || 0), 0);
+    const crudeOpen = (cr.positions || []).reduce((a, p) => a + (+p.mtm || 0), 0);
+    const niftyTr = (+tr.realized || 0) + (+tr.open_mtm || 0);
+    const allPnl = eqChg + niftyTr + crudeReal + crudeOpen;
     $("#kpis").innerHTML = [
-      ["Equity (marked)", inr(s.equity), `<span class="${cls(eqChg)}">${eqChg >= 0 ? "+" : ""}${inr(eqChg)}</span> vs start`],
+      ["All paper books (P&amp;L)", `<span class="${cls(allPnl)}">${allPnl >= 0 ? "+" : ""}${inr(allPnl)}</span>`, `main ${inr(eqChg)} · Nifty training ${inr(niftyTr)} · crude ${inr(crudeReal + crudeOpen)} (incl. open)`],
+      ["Main book equity", inr(s.equity), `<span class="${cls(eqChg)}">${eqChg >= 0 ? "+" : ""}${inr(eqChg)}</span> vs start · gated trades only`],
       ["Drawdown", pct(s.drawdown), `halt at ${pct(s.limits.halt_at, 0)}`],
       ["Capital unlocked", pct(s.cap_frac, 0), "of risk budget (earned by evidence)"],
       ["Paper trades", `${s.paper_trades}/${s.paper_needed}`, "before live is allowed"],
@@ -138,9 +144,8 @@
     // proposal
     const p = s.pending;
     if (p) {
-      const ageMin = (Date.now() - new Date(p.created).getTime()) / 60000;
-      const left = Math.max(0, 45 - ageMin);
-      $("#proposalWrap").innerHTML = `<article class="card"><h2>Proposal ${esc(p.id)} <span class="muted small">made ${ago(p.created)} · expires in ${Math.round(left)} min</span></h2>
+      const until = p.valid_until ? `valid until ${esc(p.valid_until.slice(11))} IST` : `expires in ${Math.round(Math.max(0, 45 - (Date.now() - new Date(p.created).getTime()) / 60000))} min`;
+      $("#proposalWrap").innerHTML = `<article class="card"><h2>Today's Nifty trade · main book · ${esc(p.id)} <span class="muted small">made ${ago(p.created)} · ${until}</span></h2>
         <div class="split"><div>
           ${legTable(p.legs.map((l) => ({ ...l, entry: l.limit })), false)}
           <div class="facts">
@@ -154,7 +159,7 @@
             <button class="btn good" data-cmd="approve" data-arg="${esc(p.id)}" data-confirm="Approve ${esc(p.strategy)} ×${p.lots}? The runner re-prices and re-checks the governor before sending.">Approve</button>
             <button class="btn" data-cmd="reject" data-arg="${esc(p.id)}">Reject</button>
           </div>
-          <p class="muted small">Approval re-prices at current quotes. If spot has moved more than 0.6%, the runner re-proposes instead of entering.</p>
+          <p class="muted small">Gates are open, so this is today's one Nifty trade and it counts in the main book (no separate training trade today). Approval re-prices at current quotes; if Nifty has moved more than 0.6% it re-prices and asks you to press Approve once more.</p>
         </div><div class="chart">${payoffChart(p.payoff, p.spot)}<div class="muted small">P&amp;L at expiry vs Nifty</div></div></div></article>`;
     } else $("#proposalWrap").innerHTML = "";
 
@@ -204,7 +209,7 @@
     const t = s.training;
     if (!t) return "";
     const p = t.pending;
-    let h = `<article class="card"><h2>Training book <span class="muted small">one 1-lot trade proposed every trading day; gates are recorded, not enforced</span></h2>
+    let h = `<article class="card"><h2>Training book <span class="muted small">today's Nifty trade lands here when the main book won't take it; gates are recorded, not enforced. Not counted in main-book equity.</span></h2>
       <div class="facts">
         <div><div class="l">Open trades</div><div class="v">${t.positions.length}</div></div>
         <div><div class="l">Open MTM</div><div class="v ${cls(t.open_mtm)}">${inr(t.open_mtm)}</div></div>
@@ -241,7 +246,7 @@
           <button class="btn danger" data-cmd="flatten" data-arg="${esc(pos.id)}" data-confirm="Close training trade ${esc(pos.id)} now?">Close this trade</button>
         </div><div class="chart">${payoffChart(pos.payoff, s.signal && s.signal.spot)}</div></div></div>`;
     }
-    if (!p && !t.positions.length) h += `<div class="empty">No training proposal right now. One is made each trading day from 09:45 IST.</div>`;
+    if (!p && !t.positions.length) h += `<div class="empty">No training proposal right now. There is one Nifty proposal per trading day from 09:45 IST: it is a main-book proposal when the gates are open, otherwise it appears here.</div>`;
     return h + "</article>";
   }
 

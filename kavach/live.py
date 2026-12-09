@@ -37,7 +37,17 @@ from .volmodel import WalkForwardHAR
 from . import data
 
 IST = ZoneInfo("Asia/Kolkata")
-PROPOSAL_TTL_MIN = 45
+PROPOSAL_TTL_MIN = 45        # legacy: only for proposals saved before valid_until existed
+# One Nifty proposal per day. When the gates and the governor allow a main-book entry, today's proposal
+# is a MAIN proposal (counts toward the 20 paper cycles and the top cards); otherwise it is a TRAINING
+# proposal. Both stay valid until the entry window closes (14:30), not 45 minutes.
+PROMOTE_TO_MAIN = {"T29839": "gates were open and the main book made no offer that week"}
+
+
+def _expired(p: dict, now: dt.datetime) -> bool:
+    if p.get("valid_until"):
+        return now.isoformat(timespec="minutes") > p["valid_until"]
+    return (now - dt.datetime.fromisoformat(p["created"])).total_seconds() / 60 > PROPOSAL_TTL_MIN
 
 
 def P(name: str) -> Path:
@@ -103,6 +113,38 @@ class Engine:
             self.g.S.mode = "live"
         else:
             self.g.S.mode = "paper"
+            self._migrate()
+
+    def _migrate(self):
+        """One-off: move closed training trades listed in PROMOTE_TO_MAIN into the main book."""
+        import csv
+        done = self.es.setdefault("migrations", [])
+        todo = [k for k in PROMOTE_TO_MAIN if f"promote:{k}" not in done]
+        if not todo:
+            return
+        dp = P("data_journal.csv")
+        rows = list(csv.DictReader(dp.open())) if dp.exists() else []
+        keep, moved = [], []
+        for r in rows:
+            (moved if r.get("id") in todo else keep).append(r)
+        for r in moved:
+            pnl, eq0 = float(r["pnl"]), self.g.S.equity
+            _append_csv(P("journal.csv"), {
+                "closed": r["closed"], "opened": r["opened"], "expiry": r["expiry"], "strategy": r["strategy"],
+                "lots": r["lots"], "credit": r["credit"], "max_loss": r["max_loss"], "pnl": r["pnl"],
+                "reason": f"{r['reason']} (moved from training {r['id']}: {PROMOTE_TO_MAIN[r['id']]})",
+                "mode": "paper"})
+            self.g.S.equity = eq0 + pnl
+            self.g.S.peak = max(self.g.S.peak, self.g.S.equity)
+            self.g.S.open_structures += 1          # on_trade_closed decrements it
+            self.g.on_trade_closed(pnl, eq0, r["expiry"], True)
+            log(f"MIGRATION: training trade {r['id']} moved to the main book (pnl {pnl:,.0f})")
+        if moved:
+            with dp.open("w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+                w.writeheader(); w.writerows(keep)
+        done.extend(f"promote:{k}" for k in todo)
+        _save("engine.json", self.es)
 
     def _persist(self):
         _save("engine.json", self.es)
@@ -274,7 +316,8 @@ class Engine:
         legs = b["legs"]
         credit = sum((1 if l.side == "SELL" else -1) * l.limit_price for l in legs) * b["lots"] * LOT_SIZE
         pid = hashlib.sha1(f"{now.isoformat()}{expiry}".encode()).hexdigest()[:6]
-        return {"id": pid, "created": now.isoformat(timespec="minutes"), "expiry": expiry,
+        return {"id": pid, "kind": "main", "created": now.isoformat(timespec="minutes"),
+                "valid_until": f"{now.date().isoformat()}T{self.g.L['orders']['entry_window'][1]}", "expiry": expiry,
                 "strategy": b["plan"].name, "lots": b["lots"], "spot": b["spot"], "atm_iv": b["atm_iv"],
                 "cap_frac": b["cap_frac"], "credit": credit, "max_loss": dec.max_loss_rs,
                 "take_profit": b["plan"].take_profit, "stop": b["plan"].stop,
@@ -326,7 +369,8 @@ class Engine:
         elif name == "reject":
             p = self.es.get("pending")
             if p and (not arg or arg == p["id"]):
-                self.es["pending"] = None; self.es["entered_cycle"] = p["expiry"]; msg = f"proposal {p['id']} rejected"
+                self.es["pending"] = None; self.es["entered_cycle"] = p["expiry"]
+                self.es["data_last_day"] = now.date().isoformat(); msg = f"proposal {p['id']} rejected"
             else:
                 msg = "no matching proposal"
         elif name == "approve":
@@ -347,10 +391,10 @@ class Engine:
         p = self.es.get("pending")
         if not p or (pid and pid != p["id"]):
             return "no matching proposal"
-        age = (now - dt.datetime.fromisoformat(p["created"])).total_seconds() / 60
-        if age > PROPOSAL_TTL_MIN:
+        if _expired(p, now):
             self.es["pending"] = None
-            return f"proposal {p['id']} expired ({age:.0f} min old); a fresh one will be made next step"
+            self.es["data_last_day"] = now.date().isoformat()
+            return f"proposal {p['id']} expired (valid until {p.get('valid_until', '')[11:] or '45 min'} IST)"
         if self.book:
             self.es["pending"] = None
             return "already have a position"
@@ -363,9 +407,12 @@ class Engine:
             self.es["pending"] = None
             return f"governor blocked at approval: {dec.reasons}"
         if abs(b["spot"] / p["spot"] - 1) > 0.006:
-            self.es["pending"] = self._proposal_dict(b, dec, now, p["expiry"])
-            return "spot moved >0.6% since proposal; re-proposed with fresh prices, approve again"
+            fresh = self._proposal_dict(b, dec, now, p["expiry"])
+            fresh.update(id=p["id"], valid_until=p.get("valid_until", fresh["valid_until"]))
+            self.es["pending"] = fresh
+            return "spot moved >0.6% since proposal; re-priced with fresh quotes, press Accept again"
         self.es["pending"] = None
+        self.es["data_last_day"] = now.date().isoformat()     # today's one Nifty trade is decided
         return "entered" if self._open(b, dec, now, p["expiry"]) else "execution failed; legs unwound"
 
     # ---------------- calibration samples ----------------
@@ -445,11 +492,11 @@ class Engine:
 
         if self.es.get("pending"):
             p = self.es["pending"]
-            age = (now - dt.datetime.fromisoformat(p["created"])).total_seconds() / 60
-            if age <= PROPOSAL_TTL_MIN:
+            if not _expired(p, now):
                 return f"waiting for approval of {p['id']}"
             log(f"proposal {p['id']} expired unapproved", now)
             self.es["pending"] = None
+            self.es["data_last_day"] = now.date().isoformat()
         if self.es.get("paused"):
             return "paused"
         if self.es.get("entered_cycle") == expiry:
@@ -457,6 +504,8 @@ class Engine:
         if not (3 <= td_left <= 6):
             return (f"no entry: {td_left} trading day(s) left to the {expiry} expiry; "
                     "new weekly positions open only when 3-6 trading days remain")
+        if self.training and self.approval == "manual" and self.es.get("data_last_day") == now.date().isoformat():
+            return "today's Nifty trade is already decided (one proposal per day)"
         b, why = self._build(now, expiry)
         if b is None:
             self._log_once(f"no trade: {why}", now)
@@ -472,6 +521,10 @@ class Engine:
             f"worst case Rs {prop['max_loss']:,.0f}", now)
         if self.approval == "manual":
             self.es["pending"] = prop
+            dp = self.es.get("data_pending")
+            if dp:
+                log(f"training proposal {dp['id']} replaced by main proposal {prop['id']} (same trade; gates now open)", now)
+                self.es["data_pending"] = None
             return f"proposal {prop['id']} awaiting approval"
         return "entered" if self._open(b, dec, now, expiry) else "execution failed"
 
@@ -600,6 +653,8 @@ class Engine:
             self.es["data_last_day"] = today
         if self.es.get("data_pending"):
             msgs.append(f"proposal {self.es['data_pending']['id']} awaiting approval")
+        elif self.es.get("pending"):
+            pass                                   # today's proposal is the main one
         elif self.es.get("data_last_day") != today and not self.es.get("paused"):
             prop, why = self._data_proposal(now)
             if prop is None:

@@ -75,7 +75,8 @@ def test_reject_and_expiry_and_pause(env):
     e2.es["entered_cycle"] = None
     e2.step(T0)
     pid = e2.es["pending"]["id"]
-    assert "expired" in e2.command("approve", pid, T0 + dt.timedelta(minutes=60))
+    assert e2.es["pending"]["valid_until"].endswith("T14:30")              # valid for the session, not 45 min
+    assert "expired" in e2.command("approve", pid, T0.replace(hour=14, minute=31))
 
     e3, b3, *_ = make("auto")
     e3.command("pause", "", T0)
@@ -163,3 +164,33 @@ def test_command_parse():
     assert parse("KAVACH: reset-halt RESET HALT 2026-11-05") == ("reset-halt", "RESET HALT 2026-11-05")
     assert parse("kavach: rm -rf /") is None
     assert parse("hello") is None
+
+
+def test_one_proposal_per_day_main_supersedes_training(env):
+    e, b, *_ = make("manual", training=True)
+    early = T0.replace(hour=9, minute=50)
+    e.daily_signal = lambda today: {"day": str(today), "rv_fcst": 99.0, "stress": False, "vix": 13.0}  # gates shut
+    e.step(early)
+    assert e.es.get("pending") is None and e.es["data_pending"]["id"].startswith("T")
+    e.daily_signal = lambda today: {"day": str(today), "rv_fcst": 10.0, "stress": False, "vix": 13.0}  # gates open
+    e.step(early + dt.timedelta(minutes=30))
+    assert e.es["pending"] and e.es.get("data_pending") is None          # one proposal, now a main one
+    pid = e.es["pending"]["id"]
+    assert e.command("approve", pid, early + dt.timedelta(minutes=40)) == "entered"
+    r = e.step(early + dt.timedelta(minutes=45))
+    assert e.es.get("data_pending") is None                              # no second trade today
+
+
+def test_migration_promotes_training_trade_to_main(env):
+    st = env / "state"
+    (st / "data_journal.csv").write_text(
+        "closed,opened,id,expiry,td_left_at_entry,strategy,lots,credit,max_loss,pnl,reason,gate_open,gate_reason\n"
+        "2026-12-01T15:11+05:30,2026-11-23T10:04+05:30,T29839,2026-12-01,5,fly_1.0_hold,1,27006.14,18493.86,7687.16,expiry close,True,gates open\n"
+        "2026-12-01T15:11+05:30,2026-11-27T10:11+05:30,T82ead,2026-12-01,2,fly_1.0_hold,1,16928.76,12321.24,6535.24,expiry close,False,no premium\n")
+    e, *_ = make("manual", training=True)
+    assert e.g.S.paper_trades == 1 and round(e.g.S.equity) == 107687
+    assert "T29839" in (st / "journal.csv").read_text()
+    dj = (st / "data_journal.csv").read_text()
+    assert "T29839" not in dj and "T82ead" in dj
+    e2, *_ = make("manual", training=True)                                # idempotent
+    assert e2.es["migrations"] == ["promote:T29839"]
