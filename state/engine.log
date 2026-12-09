@@ -398,3 +398,7 @@
 2026-12-09 14:30:47 training proposal T9cdb8 expired unapproved
 2026-12-09 15:03:21 proposal 370725 expired unapproved
 2026-12-09 15:03:21 GOVERNOR BLOCKED: outside entry window 09:45-14:30
+2026-12-09 15:05:24 COMMAND approve 370725 -> no matching proposal
+2026-12-09 15:05:24 [crude] OPENED CTa091f (training) exp 2026-12-16 credit Rs 1,077 worst case Rs 2,923
+2026-12-09 15:05:24 COMMAND approve CTa091f -> crude training trade CTa091f opened
+2026-12-09 15:05:24 COMMAND approve CTa091f -> no matching crude proposal

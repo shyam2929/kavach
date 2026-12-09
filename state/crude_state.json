@@ -1,59 +1,6 @@
 {
  "pending": {
-  "training": {
-   "id": "CTa091f",
-   "book": "training",
-   "created": "2026-12-09T10:01+05:30",
-   "valid_until": "2026-12-09T22:00",
-   "expiry": "2026-12-16",
-   "td_left": 5,
-   "strategy": "crude condor 0.6/1.5 sigma",
-   "lots": 1,
-   "spot": 7613.367507194518,
-   "atm_iv": 0.3725463328799351,
-   "credit": 1087.0,
-   "max_loss": 2913.0,
-   "gate_open": false,
-   "gate_reason": "stress: crude -5.1% in 5 days",
-   "legs": [
-    {
-     "cp": "P",
-     "strike": 7000.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 16.3,
-     "bid": 14.948475032946815,
-     "ask": 16.948475032946817
-    },
-    {
-     "cp": "C",
-     "strike": 8250.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 10.5,
-     "bid": 9.17519730372864,
-     "ask": 11.17519730372864
-    },
-    {
-     "cp": "P",
-     "strike": 7350.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 66.3,
-     "bid": 65.6049182123989,
-     "ask": 67.6049182123989
-    },
-    {
-     "cp": "C",
-     "strike": 7850.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 69.2,
-     "bid": 68.4792609657394,
-     "ask": 70.56492373626952
-    }
-   ]
-  },
+  "training": null,
   "main": null
  },
  "positions": [
@@ -137,7 +84,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -129.38058670509804,
+   "last_mtm": -80.6119756057343,
    "lots": 1
   },
   {
@@ -220,12 +167,95 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": 389.86117867798873,
+   "last_mtm": 408.71837000791413,
+   "lots": 1
+  },
+  {
+   "id": "CTa091f",
+   "book": "training",
+   "expiry": "2026-12-16",
+   "td_left": 5,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "spot": 7613.367507194518,
+   "atm_iv": 0.3725463328799351,
+   "gate_open": false,
+   "gate_reason": "stress: crude -5.1% in 5 days",
+   "opened": "2026-12-09T15:05+05:30",
+   "fills": [
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 7000.0,
+      "expiry": "2026-12-16",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 15.6,
+      "bid": 13.567381196260573,
+      "ask": 15.567381196260573,
+      "security_id": "SYN-CRUDEOILM-2026-12-16-7000-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 15.567381196260573
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 8250.0,
+      "expiry": "2026-12-16",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 12.8,
+      "bid": 10.724802769246368,
+      "ask": 12.724802769246368,
+      "security_id": "SYN-CRUDEOILM-2026-12-16-8250-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 12.724802769246368
+    },
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 7350.0,
+      "expiry": "2026-12-16",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 60.3,
+      "bid": 60.373907519749814,
+      "ask": 62.373907519749814,
+      "security_id": "SYN-CRUDEOILM-2026-12-16-7350-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 60.373907519749814
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 7850.0,
+      "expiry": "2026-12-16",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 75.6,
+      "bid": 75.63614791431291,
+      "ask": 77.93978693708388,
+      "security_id": "SYN-CRUDEOILM-2026-12-16-7850-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 75.63614791431291
+    }
+   ],
+   "credit": 1077.178714685558,
+   "max_loss": 2922.8212853144505,
+   "tp_rs": 646.3072288113348,
+   "last_mtm": -84.13697730203378,
    "lots": 1
   }
  ],
  "last_day": {
-  "training": "2026-12-08",
+  "training": "2026-12-09",
   "main": "2026-12-03"
  },
  "paused": false,
@@ -243,7 +273,7 @@
    "crude -6.7% in 5 days"
   ]
  },
- "last_step": "2026-12-09T15:03:21+05:30",
+ "last_step": "2026-12-09T15:05:24+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },

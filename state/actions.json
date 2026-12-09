@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-11-23T10:04:54+05:30",
-  "cmd": "approve",
-  "arg": "T29839",
-  "result": "training trade T29839 opened",
-  "issue": 14
- },
- {
-  "ts": "2026-11-23T10:04:54+05:30",
-  "cmd": "approve",
-  "arg": "CTad789",
-  "result": "crude training trade CTad789 opened",
-  "issue": 15
- },
- {
-  "ts": "2026-11-24T21:19:09+05:30",
-  "cmd": "approve",
-  "arg": "CTcb6b7",
-  "result": "crude training trade CTcb6b7 opened",
-  "issue": 16
- },
- {
   "ts": "2026-11-25T14:37:18+05:30",
   "cmd": "approve",
   "arg": "CTaeb8f",
@@ -103,5 +82,26 @@
   "arg": "Cebd2b",
   "result": "crude main trade Cebd2b opened",
   "issue": 28
+ },
+ {
+  "ts": "2026-12-09T15:05:24+05:30",
+  "cmd": "approve",
+  "arg": "370725",
+  "result": "no matching proposal",
+  "issue": 29
+ },
+ {
+  "ts": "2026-12-09T15:05:24+05:30",
+  "cmd": "approve",
+  "arg": "CTa091f",
+  "result": "crude training trade CTa091f opened",
+  "issue": 30
+ },
+ {
+  "ts": "2026-12-09T15:05:24+05:30",
+  "cmd": "approve",
+  "arg": "CTa091f",
+  "result": "no matching crude proposal",
+  "issue": 31
  }
 ]
