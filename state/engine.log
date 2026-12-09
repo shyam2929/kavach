@@ -380,3 +380,5 @@
 2026-12-09 09:40:56 training: no proposal (outside entry window 09:45-14:30)
 2026-12-09 09:42:59 GOVERNOR BLOCKED: outside entry window 09:45-14:30
 2026-12-09 09:42:59 training: no proposal (outside entry window 09:45-14:30)
+2026-12-09 09:45:02 PROPOSAL 9cdb80 fly_1.0_hold x1 credit Rs 20,059 worst case Rs 12,441
+2026-12-09 09:45:02 TRAINING PROPOSAL T9cdb8 fly_1.0_hold exp 2026-12-15 credit Rs 20,059 worst case Rs 12,441 [gates open]
