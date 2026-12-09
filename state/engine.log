@@ -354,3 +354,5 @@
 2026-12-09 09:02:07 [crude] CLOSED CT3eea9 (target) pnl 1,207
 2026-12-09 09:16:25 no trade: no edge: ATM IV 13.5 < forecast RV 13.7
 2026-12-09 09:16:25 training: no proposal (outside entry window 09:45-14:30)
+2026-12-09 09:18:27 no trade: no edge: ATM IV 13.6 < forecast RV 13.7
+2026-12-09 09:18:27 training: no proposal (outside entry window 09:45-14:30)
