@@ -352,3 +352,5 @@
 2026-12-08 22:01:34 [crude] training proposal CT3ebee lapsed
 2026-12-09 09:00:04 [crude] CLOSED CTb430d (target) pnl 1,483
 2026-12-09 09:02:07 [crude] CLOSED CT3eea9 (target) pnl 1,207
+2026-12-09 09:16:25 no trade: no edge: ATM IV 13.5 < forecast RV 13.7
+2026-12-09 09:16:25 training: no proposal (outside entry window 09:45-14:30)
