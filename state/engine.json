@@ -1,59 +1,8 @@
 {
  "entered_cycle": "2026-12-08",
  "paused": false,
- "pending": {
-  "id": "370725",
-  "created": "2026-12-09T14:18+05:30",
-  "expiry": "2026-12-15",
-  "strategy": "fly_1.0_hold",
-  "lots": 1,
-  "spot": 25868.75,
-  "atm_iv": 0.14911972904977625,
-  "cap_frac": 0.35,
-  "credit": 19919.250000000004,
-  "max_loss": 12580.750000000116,
-  "take_profit": 0.8,
-  "stop": 1.01,
-  "legs": [
-   {
-    "cp": "P",
-    "strike": 25400.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 53.4,
-    "bid": 53.020870430991785,
-    "ask": 53.55374350064999
-   },
-   {
-    "cp": "C",
-    "strike": 26400.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 36.5,
-    "bid": 36.17305158147811,
-    "ask": 36.67305158147811
-   },
-   {
-    "cp": "P",
-    "strike": 25900.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 201.55,
-    "bid": 200.8690241904019,
-    "ask": 202.8878083531195
-   },
-   {
-    "cp": "C",
-    "strike": 25900.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 194.8,
-    "bid": 194.15511251332447,
-    "ask": 196.10642017677498
-   }
-  ]
- },
- "last_step": "2026-12-09T15:01:19+05:30",
+ "pending": null,
+ "last_step": "2026-12-09T15:03:21+05:30",
  "last_signal": {
   "asof": "2026-12-09",
   "rv_fcst": 12.786614845124387,
@@ -63,12 +12,12 @@
   "ret5": 0.01029353235134245,
   "dd20": -0.008219756963173452,
   "spot_close": 25935.599609375,
-  "atm_iv": 0.14911972904977625,
-  "spot": 25868.75
+  "atm_iv": 0.15109287446839542,
+  "spot": 25922.80078125
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
- "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
+ "last_reason": "GOVERNOR BLOCKED: outside entry window 09:45-14:30",
  "data_pending": null,
  "data_last_day": "2026-12-09"
 }
