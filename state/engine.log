@@ -382,3 +382,4 @@
 2026-12-09 09:42:59 training: no proposal (outside entry window 09:45-14:30)
 2026-12-09 09:45:02 PROPOSAL 9cdb80 fly_1.0_hold x1 credit Rs 20,059 worst case Rs 12,441
 2026-12-09 09:45:02 TRAINING PROPOSAL T9cdb8 fly_1.0_hold exp 2026-12-15 credit Rs 20,059 worst case Rs 12,441 [gates open]
+2026-12-09 10:01:19 [crude] PROPOSAL CTa091f (training) exp 2026-12-16 credit Rs 1,087 worst case Rs 2,913 [stress: crude -5.1% in 5 days]

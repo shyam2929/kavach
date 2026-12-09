@@ -1,6 +1,59 @@
 {
  "pending": {
-  "training": null,
+  "training": {
+   "id": "CTa091f",
+   "book": "training",
+   "created": "2026-12-09T10:01+05:30",
+   "valid_until": "2026-12-09T22:00",
+   "expiry": "2026-12-16",
+   "td_left": 5,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "lots": 1,
+   "spot": 7613.367507194518,
+   "atm_iv": 0.3725463328799351,
+   "credit": 1087.0,
+   "max_loss": 2913.0,
+   "gate_open": false,
+   "gate_reason": "stress: crude -5.1% in 5 days",
+   "legs": [
+    {
+     "cp": "P",
+     "strike": 7000.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 16.3,
+     "bid": 14.948475032946815,
+     "ask": 16.948475032946817
+    },
+    {
+     "cp": "C",
+     "strike": 8250.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 10.5,
+     "bid": 9.17519730372864,
+     "ask": 11.17519730372864
+    },
+    {
+     "cp": "P",
+     "strike": 7350.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 66.3,
+     "bid": 65.6049182123989,
+     "ask": 67.6049182123989
+    },
+    {
+     "cp": "C",
+     "strike": 7850.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 69.2,
+     "bid": 68.4792609657394,
+     "ask": 70.56492373626952
+    }
+   ]
+  },
   "main": null
  },
  "positions": [
@@ -84,7 +137,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -191.279911979874,
+   "last_mtm": -189.88112346794458,
    "lots": 1
   },
   {
@@ -167,7 +220,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": 365.1694908973159,
+   "last_mtm": 365.7312545371765,
    "lots": 1
   }
  ],
@@ -190,7 +243,7 @@
    "crude -5.1% in 5 days"
   ]
  },
- "last_step": "2026-12-09T09:59:17+05:30",
+ "last_step": "2026-12-09T10:01:19+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
