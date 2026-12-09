@@ -1,0 +1,2 @@
+closed,opened,expiry,strategy,lots,credit,max_loss,pnl,reason,mode
+2026-12-01T15:11+05:30,2026-11-23T10:04+05:30,2026-12-01,fly_1.0_hold,1,27006.14,18493.86,7687.16,expiry close (moved from training T29839: gates were open and the main book made no offer that week),paper

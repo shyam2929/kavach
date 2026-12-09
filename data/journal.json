@@ -1,1 +1,1 @@
-[]
+[{"closed": "2026-12-01T15:11+05:30", "opened": "2026-11-23T10:04+05:30", "expiry": "2026-12-01", "strategy": "fly_1.0_hold", "lots": "1", "credit": "27006.14", "max_loss": "18493.86", "pnl": "7687.16", "reason": "expiry close (moved from training T29839: gates were open and the main book made no offer that week)", "mode": "paper"}]

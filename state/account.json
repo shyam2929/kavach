@@ -1,6 +1,6 @@
 {
- "equity": 100000,
- "peak": 100000,
+ "equity": 107687.16,
+ "peak": 107687.16,
  "day": "2026-12-09",
  "day_start_equity": 100000,
  "week_start_equity": 100000,
@@ -10,7 +10,9 @@
  "cooldown_until_expiry": "",
  "halted": false,
  "halt_reason": "",
- "trade_returns": [],
- "paper_trades": 0,
+ "trade_returns": [
+  0.0768716
+ ],
+ "paper_trades": 1,
  "mode": "paper"
 }

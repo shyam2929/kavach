@@ -2,7 +2,7 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-10T05:00:52+05:30",
+ "last_step": "2026-12-10T05:01:33+05:30",
  "last_signal": {
   "asof": "2026-12-08",
   "rv_fcst": 14.636031144850934,
@@ -19,5 +19,8 @@
  "strategy": "fly_1.0_hold",
  "last_reason": "GOVERNOR BLOCKED: outside entry window 09:45-14:30",
  "data_pending": null,
- "data_last_day": "2026-12-09"
+ "data_last_day": "2026-12-09",
+ "migrations": [
+  "promote:T29839"
+ ]
 }

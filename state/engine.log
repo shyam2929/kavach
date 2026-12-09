@@ -402,3 +402,4 @@
 2026-12-09 15:05:24 [crude] OPENED CTa091f (training) exp 2026-12-16 credit Rs 1,077 worst case Rs 2,923
 2026-12-09 15:05:24 COMMAND approve CTa091f -> crude training trade CTa091f opened
 2026-12-09 15:05:24 COMMAND approve CTa091f -> no matching crude proposal
+2026-12-10 05:01:33 MIGRATION: training trade T29839 moved to the main book (pnl 7,687)
