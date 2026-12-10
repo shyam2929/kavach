@@ -2,7 +2,7 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-10T09:14:18+05:30",
+ "last_step": "2026-12-10T09:16:20+05:30",
  "last_signal": {
   "asof": "2026-12-08",
   "rv_fcst": 14.636031144850934,
@@ -12,12 +12,12 @@
   "ret5": 0.001624570949303461,
   "dd20": -0.008229316991261948,
   "spot_close": 25935.349609375,
-  "atm_iv": 0.152913759976477,
-  "spot": 25911.599609375
+  "atm_iv": 0.13360798883618824,
+  "spot": 25965.099609375
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
- "last_reason": "GOVERNOR BLOCKED: outside entry window 09:45-14:30",
+ "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
  "data_pending": null,
  "data_last_day": "2026-12-09",
  "migrations": [

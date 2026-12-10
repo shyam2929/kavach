@@ -403,3 +403,5 @@
 2026-12-09 15:05:24 COMMAND approve CTa091f -> crude training trade CTa091f opened
 2026-12-09 15:05:24 COMMAND approve CTa091f -> no matching crude proposal
 2026-12-10 05:01:33 MIGRATION: training trade T29839 moved to the main book (pnl 7,687)
+2026-12-10 09:16:20 no trade: no edge: ATM IV 13.4 < forecast RV 14.6
+2026-12-10 09:16:20 training: no proposal (outside entry window 09:45-14:30)
