@@ -2,7 +2,7 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-10T09:46:55+05:30",
+ "last_step": "2026-12-10T09:48:57+05:30",
  "last_signal": {
   "asof": "2026-12-08",
   "rv_fcst": 14.636031144850934,
@@ -12,12 +12,12 @@
   "ret5": 0.001624570949303461,
   "dd20": -0.008229316991261948,
   "spot_close": 25935.349609375,
-  "atm_iv": 0.13548170222009637,
-  "spot": 25898.599609375
+  "atm_iv": 0.13568461899173823,
+  "spot": 25899.05078125
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
- "last_reason": "no trade: no edge: ATM IV 13.5 < forecast RV 14.6",
+ "last_reason": "no trade: no edge: ATM IV 13.6 < forecast RV 14.6",
  "data_pending": {
   "id": "T05c10",
   "kind": "training",
