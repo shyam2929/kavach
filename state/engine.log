@@ -457,3 +457,5 @@
 2026-12-11 12:56:00 FILLED SELL 1x C25750 @ 225.37
 2026-12-11 12:55:58 TRAINING OPENED T3da42 fly_1.0_hold exp 2026-12-15 credit Rs 15,570 worst case Rs 10,430 [gates open]
 2026-12-11 12:55:58 COMMAND approve T3da42 -> training trade T3da42 opened
+2026-12-11 12:58:04 [crude] OPENED CT58576 (training) exp 2027-01-15 credit Rs 2,213 worst case Rs 5,287
+2026-12-11 12:58:04 COMMAND approve CT58576 -> crude training trade CT58576 opened

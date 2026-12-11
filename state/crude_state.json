@@ -1,59 +1,6 @@
 {
  "pending": {
-  "training": {
-   "id": "CT58576",
-   "book": "training",
-   "created": "2026-12-11T10:01+05:30",
-   "valid_until": "2026-12-11T22:00",
-   "expiry": "2027-01-15",
-   "td_left": 24,
-   "strategy": "crude condor 0.6/1.5 sigma",
-   "lots": 1,
-   "spot": 7399.411962893675,
-   "atm_iv": 0.36421178849036784,
-   "credit": 2269.0,
-   "max_loss": 5231.000000000007,
-   "gate_open": false,
-   "gate_reason": "stress: crude -10.7% below 20-day high",
-   "legs": [
-    {
-     "cp": "P",
-     "strike": 6150.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 29.4,
-     "bid": 28.0722012451786,
-     "ask": 30.0722012451786
-    },
-    {
-     "cp": "C",
-     "strike": 8650.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 29.5,
-     "bid": 28.161598155788845,
-     "ask": 30.161598155788845
-    },
-    {
-     "cp": "P",
-     "strike": 6900.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 142.7,
-     "bid": 141.29109100227342,
-     "ask": 145.5943729617335
-    },
-    {
-     "cp": "C",
-     "strike": 7900.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 143.1,
-     "bid": 141.6705262557221,
-     "ask": 145.98536461884055
-    }
-   ]
-  },
+  "training": null,
   "main": null
  },
  "positions": [
@@ -137,7 +84,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -2109.267603095268,
+   "last_mtm": -2074.990378717985,
    "lots": 1
   },
   {
@@ -220,7 +167,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": -277.1321926146868,
+   "last_mtm": -268.482678355045,
    "lots": 1
   },
   {
@@ -303,12 +250,95 @@
    "credit": 1077.178714685558,
    "max_loss": 2922.8212853144505,
    "tp_rs": 646.3072288113348,
-   "last_mtm": -276.0631034179511,
+   "last_mtm": -257.14214248978305,
+   "lots": 1
+  },
+  {
+   "id": "CT58576",
+   "book": "training",
+   "expiry": "2027-01-15",
+   "td_left": 24,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "spot": 7399.411962893675,
+   "atm_iv": 0.36421178849036784,
+   "gate_open": false,
+   "gate_reason": "stress: crude -10.7% below 20-day high",
+   "opened": "2026-12-11T12:58+05:30",
+   "fills": [
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 6150.0,
+      "expiry": "2027-01-15",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 36.9,
+      "bid": 34.82364725846249,
+      "ask": 36.82364725846249,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-6150-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 36.82364725846249
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 8650.0,
+      "expiry": "2027-01-15",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 21.7,
+      "bid": 19.69735919019967,
+      "ask": 21.69735919019967,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-8650-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 21.69735919019967
+    },
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 6900.0,
+      "expiry": "2027-01-15",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 169.9,
+      "bid": 169.99568994382446,
+      "ask": 175.17322364769728,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-6900-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 169.99568994382446
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 7900.0,
+      "expiry": "2027-01-15",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 109.8,
+      "bid": 109.80082979524661,
+      "ask": 113.1450175047465,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-7900-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 109.80082979524661
+    }
+   ],
+   "credit": 2212.7551329040894,
+   "max_loss": 5287.24486709592,
+   "tp_rs": 1327.6530797424537,
+   "last_mtm": -125.21721413372717,
    "lots": 1
   }
  ],
  "last_day": {
-  "training": "2026-12-10",
+  "training": "2026-12-11",
   "main": "2026-12-03"
  },
  "paused": false,
@@ -326,7 +356,7 @@
    "crude -10.7% below 20-day high"
   ]
  },
- "last_step": "2026-12-11T12:55:58+05:30",
+ "last_step": "2026-12-11T12:58:04+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
