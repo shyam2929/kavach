@@ -448,3 +448,4 @@
 2026-12-10 17:29:48 command channel error: <HTTPError 503: 'Service Unavailable'>
 2026-12-10 21:18:18 command channel error: <HTTPError 503: 'Service Unavailable'>
 2026-12-10 22:01:42 [crude] training proposal CT9990b lapsed
+2026-12-11 09:16:19 training: no proposal (outside entry window 09:45-14:30)
