@@ -1,6 +1,59 @@
 {
  "pending": {
-  "training": null,
+  "training": {
+   "id": "CT58576",
+   "book": "training",
+   "created": "2026-12-11T10:01+05:30",
+   "valid_until": "2026-12-11T22:00",
+   "expiry": "2027-01-15",
+   "td_left": 24,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "lots": 1,
+   "spot": 7399.411962893675,
+   "atm_iv": 0.36421178849036784,
+   "credit": 2269.0,
+   "max_loss": 5231.000000000007,
+   "gate_open": false,
+   "gate_reason": "stress: crude -10.7% below 20-day high",
+   "legs": [
+    {
+     "cp": "P",
+     "strike": 6150.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 29.4,
+     "bid": 28.0722012451786,
+     "ask": 30.0722012451786
+    },
+    {
+     "cp": "C",
+     "strike": 8650.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 29.5,
+     "bid": 28.161598155788845,
+     "ask": 30.161598155788845
+    },
+    {
+     "cp": "P",
+     "strike": 6900.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 142.7,
+     "bid": 141.29109100227342,
+     "ask": 145.5943729617335
+    },
+    {
+     "cp": "C",
+     "strike": 7900.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 143.1,
+     "bid": 141.6705262557221,
+     "ask": 145.98536461884055
+    }
+   ]
+  },
   "main": null
  },
  "positions": [
@@ -84,7 +137,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -1249.325638722663,
+   "last_mtm": -1294.0962113819744,
    "lots": 1
   },
   {
@@ -167,7 +220,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": 140.88741203537393,
+   "last_mtm": 120.30078510835733,
    "lots": 1
   },
   {
@@ -250,7 +303,7 @@
    "credit": 1077.178714685558,
    "max_loss": 2922.8212853144505,
    "tp_rs": 646.3072288113348,
-   "last_mtm": 109.89299335664919,
+   "last_mtm": 94.47817907731223,
    "lots": 1
   }
  ],
@@ -273,7 +326,7 @@
    "crude -10.7% below 20-day high"
   ]
  },
- "last_step": "2026-12-11T09:59:05+05:30",
+ "last_step": "2026-12-11T10:01:07+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
