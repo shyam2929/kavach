@@ -449,3 +449,4 @@
 2026-12-10 21:18:18 command channel error: <HTTPError 503: 'Service Unavailable'>
 2026-12-10 22:01:42 [crude] training proposal CT9990b lapsed
 2026-12-11 09:16:19 training: no proposal (outside entry window 09:45-14:30)
+2026-12-11 09:46:53 TRAINING PROPOSAL T3da42 fly_1.0_hold exp 2026-12-15 credit Rs 15,191 worst case Rs 10,810 [gates open]
