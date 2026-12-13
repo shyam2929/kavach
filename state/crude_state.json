@@ -346,18 +346,18 @@
   "asof": "2026-12-11",
   "ovx": 40.02000045776367,
   "ovx_ch5": -0.03510855939360332,
-  "ret5": -0.07240570378050451,
-  "dd20": -0.14323510324021194,
+  "ret5": -0.06888449184616086,
+  "dd20": -0.14021293473554963,
   "wti": 77.19999694824219,
-  "inr": 92.41999816894531,
-  "mcx": 7134.823576599127,
+  "inr": 92.74600219726562,
+  "mcx": 7159.9910865905695,
   "stress": true,
   "stress_reasons": [
-   "crude -7.2% in 5 days",
-   "crude -14.3% below 20-day high"
+   "crude -6.9% in 5 days",
+   "crude -14.0% below 20-day high"
   ]
  },
- "last_step": "2026-12-13T13:26:56+05:30",
+ "last_step": "2026-12-13T13:27:29+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
