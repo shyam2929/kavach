@@ -461,3 +461,4 @@
 2026-12-11 12:58:04 COMMAND approve CT58576 -> crude training trade CT58576 opened
 2026-12-14 09:47:00 TRAINING PROPOSAL T22e84 fly_1.0_hold exp 2026-12-22 credit Rs 24,872 worst case Rs 17,378 [gates open]
 2026-12-14 10:01:16 [crude] PROPOSAL CTbbfaf (training) exp 2027-01-15 credit Rs 2,352 worst case Rs 5,648 [stress: crude -6.9% in 5 days; crude -14.0% below 20-day high]
+2026-12-14 14:30:18 training proposal T22e84 expired unapproved
