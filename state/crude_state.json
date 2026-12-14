@@ -1,6 +1,59 @@
 {
  "pending": {
-  "training": null,
+  "training": {
+   "id": "CTbbfaf",
+   "book": "training",
+   "created": "2026-12-14T10:01+05:30",
+   "valid_until": "2026-12-14T22:00",
+   "expiry": "2027-01-15",
+   "td_left": 23,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "lots": 1,
+   "spot": 7194.844188476563,
+   "atm_iv": 0.39665380855132226,
+   "credit": 2352.0,
+   "max_loss": 5648.000000000004,
+   "gate_open": false,
+   "gate_reason": "stress: crude -6.9% in 5 days; crude -14.0% below 20-day high",
+   "legs": [
+    {
+     "cp": "P",
+     "strike": 5900.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 26.4,
+     "bid": 25.018864671751853,
+     "ask": 27.018864671751853
+    },
+    {
+     "cp": "C",
+     "strike": 8450.0,
+     "side": "BUY",
+     "lots": 1,
+     "limit": 31.7,
+     "bid": 30.321528805756493,
+     "ask": 32.32152880575649
+    },
+    {
+     "cp": "P",
+     "strike": 6700.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 146.5,
+     "bid": 145.04671911189493,
+     "ask": 149.46438568383084
+    },
+    {
+     "cp": "C",
+     "strike": 7700.0,
+     "side": "SELL",
+     "lots": 1,
+     "limit": 146.8,
+     "bid": 145.25814329759754,
+     "ask": 149.682249184834
+    }
+   ]
+  },
   "main": null
  },
  "positions": [
@@ -84,7 +137,7 @@
    "credit": 1724.2630228589978,
    "max_loss": 4275.736977141016,
    "tp_rs": 1034.5578137153987,
-   "last_mtm": -2965.124346759778,
+   "last_mtm": -2953.476420191744,
    "lots": 1
   },
   {
@@ -167,7 +220,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": -739.1658679694228,
+   "last_mtm": -732.7035553079579,
    "lots": 1
   },
   {
@@ -250,7 +303,7 @@
    "credit": 1077.178714685558,
    "max_loss": 2922.8212853144505,
    "tp_rs": 646.3072288113348,
-   "last_mtm": -575.8544119046763,
+   "last_mtm": -565.8606978729871,
    "lots": 1
   },
   {
@@ -333,7 +386,7 @@
    "credit": 2212.7551329040894,
    "max_loss": 5287.24486709592,
    "tp_rs": 1327.6530797424537,
-   "last_mtm": -310.4523063165883,
+   "last_mtm": -309.411336475604,
    "lots": 1
   }
  ],
@@ -357,7 +410,7 @@
    "crude -14.0% below 20-day high"
   ]
  },
- "last_step": "2026-12-14T09:59:14+05:30",
+ "last_step": "2026-12-14T10:01:16+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)"
  },
