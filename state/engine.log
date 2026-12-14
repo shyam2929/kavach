@@ -464,3 +464,5 @@
 2026-12-14 14:30:18 training proposal T22e84 expired unapproved
 2026-12-14 17:00:23 [crude] CLOSED CT9da78 (pre-expiry close (avoid devolvement)) pnl -2,788
 2026-12-14 17:00:23 [crude] CLOSED CTa091f (pre-expiry close (avoid devolvement)) pnl -429
+2026-12-14 17:10:35 [crude] OPENED CTbbfaf (training) exp 2027-01-15 credit Rs 2,317 worst case Rs 5,683
+2026-12-14 17:10:35 COMMAND approve CTbbfaf -> crude training trade CTbbfaf opened
