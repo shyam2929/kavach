@@ -473,3 +473,4 @@
 2026-12-15 10:01:42 [crude] PROPOSAL CT2a96b (training) exp 2027-01-15 credit Rs 2,248 worst case Rs 5,252 [stress: crude -5.6% in 5 days; crude -11.6% below 20-day high]
 2026-12-15 10:30:23 command channel error: <HTTPError 503: 'Service Unavailable'>
 2026-12-15 14:30:24 training proposal T54446 expired unapproved
+2026-12-15 15:11:10 TRAINING CLOSED T3da42 (expiry close) pnl 3,687
