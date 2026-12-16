@@ -511,3 +511,5 @@
 2026-12-16 11:31:38 [crude] PROPOSAL CT2d936 (training) exp 2027-01-15 credit Rs 2,270 worst case Rs 5,230 [stress: crude -7.8% in 5 days; crude -13.2% below 20-day high]
 2026-12-16 14:01:57 command channel error: <HTTPError 503: 'Service Unavailable'>
 2026-12-16 14:30:26 proposal 5b3670 expired unapproved
+2026-12-16 14:40:36 [crude] OPENED CT2d936 (training) exp 2027-01-15 credit Rs 2,238 worst case Rs 5,262
+2026-12-16 14:40:36 COMMAND approve CT2d936 -> crude training trade CT2d936 opened
