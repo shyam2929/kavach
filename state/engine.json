@@ -1,61 +1,8 @@
 {
  "entered_cycle": "2026-12-08",
  "paused": false,
- "pending": {
-  "id": "5b3670",
-  "kind": "main",
-  "created": "2026-12-16T09:47+05:30",
-  "valid_until": "2026-12-16T14:30",
-  "expiry": "2026-12-22",
-  "strategy": "fly_1.0_hold",
-  "lots": 1,
-  "spot": 25704.55078125,
-  "atm_iv": 0.14116067572022223,
-  "cap_frac": 0.35,
-  "credit": 20595.25,
-  "max_loss": 15154.750000000116,
-  "take_profit": 0.8,
-  "stop": 1.01,
-  "legs": [
-   {
-    "cp": "P",
-    "strike": 25200.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 50.4,
-    "bid": 50.06295199130948,
-    "ask": 50.5660972374533
-   },
-   {
-    "cp": "C",
-    "strike": 26250.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 36.7,
-    "bid": 36.3524154809765,
-    "ask": 36.8524154809765
-   },
-   {
-    "cp": "P",
-    "strike": 25750.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 212.8,
-    "bid": 212.09418066185586,
-    "ask": 214.22578046750263
-   },
-   {
-    "cp": "C",
-    "strike": 25750.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 191.15,
-    "bid": 190.51548965045995,
-    "ask": 192.43021818966056
-   }
-  ]
- },
- "last_step": "2026-12-16T14:28:24+05:30",
+ "pending": null,
+ "last_step": "2026-12-16T14:30:26+05:30",
  "last_signal": {
   "asof": "2026-12-16",
   "rv_fcst": 13.59097951805219,
@@ -72,7 +19,7 @@
  "strategy": "fly_1.0_hold",
  "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
  "data_pending": null,
- "data_last_day": "2026-12-15",
+ "data_last_day": "2026-12-16",
  "migrations": [
   "promote:T29839"
  ]
