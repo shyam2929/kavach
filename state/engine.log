@@ -509,3 +509,4 @@
 2026-12-16 09:47:02 PROPOSAL 5b3670 fly_1.0_hold x1 credit Rs 20,595 worst case Rs 15,155
 2026-12-16 10:01:18 [crude] training: no proposal (no options expiry 5-60 trading days out)
 2026-12-16 11:31:38 [crude] PROPOSAL CT2d936 (training) exp 2027-01-15 credit Rs 2,270 worst case Rs 5,230 [stress: crude -7.8% in 5 days; crude -13.2% below 20-day high]
+2026-12-16 14:01:57 command channel error: <HTTPError 503: 'Service Unavailable'>
