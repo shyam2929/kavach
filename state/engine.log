@@ -513,3 +513,5 @@
 2026-12-16 14:30:26 proposal 5b3670 expired unapproved
 2026-12-16 14:40:36 [crude] OPENED CT2d936 (training) exp 2027-01-15 credit Rs 2,238 worst case Rs 5,262
 2026-12-16 14:40:36 COMMAND approve CT2d936 -> crude training trade CT2d936 opened
+2026-12-17 09:16:18 GOVERNOR BLOCKED: outside entry window 09:45-14:30
+2026-12-17 09:16:18 training: no proposal (outside entry window 09:45-14:30)
