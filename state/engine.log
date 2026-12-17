@@ -545,3 +545,4 @@
 2026-12-17 09:43:19 training: no proposal (outside entry window 09:45-14:30)
 2026-12-17 09:45:21 PROPOSAL aa4754 fly_1.0_hold x1 credit Rs 17,296 worst case Rs 11,954
 2026-12-17 10:01:40 [crude] PROPOSAL CTa8908 (training) exp 2027-01-15 credit Rs 2,253 worst case Rs 5,247 [gates open]
+2026-12-17 14:30:35 proposal aa4754 expired unapproved
