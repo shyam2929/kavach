@@ -547,3 +547,4 @@
 2026-12-17 10:01:40 [crude] PROPOSAL CTa8908 (training) exp 2027-01-15 credit Rs 2,253 worst case Rs 5,247 [gates open]
 2026-12-17 14:30:35 proposal aa4754 expired unapproved
 2026-12-17 22:00:06 [crude] training proposal CTa8908 lapsed
+2026-12-17 22:16:23 COMMAND approve CTa8908 -> no matching crude proposal
