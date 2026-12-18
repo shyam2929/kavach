@@ -551,3 +551,5 @@
 2026-12-18 09:46:50 TRAINING PROPOSAL T03d39 fly_1.0_hold exp 2026-12-22 credit Rs 14,235 worst case Rs 8,515 [no premium (IV 13.2 < RV fcst 13.7)]
 2026-12-18 10:01:04 [crude] PROPOSAL CT12ce9 (training) exp 2027-01-15 credit Rs 2,236 worst case Rs 5,264 [gates open]
 2026-12-18 14:31:48 training proposal T03d39 expired unapproved
+2026-12-18 16:11:15 [crude] OPENED CT12ce9 (training) exp 2027-01-15 credit Rs 2,187 worst case Rs 5,313
+2026-12-18 16:11:15 COMMAND approve CT12ce9 -> crude training trade CT12ce9 opened
