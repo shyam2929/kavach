@@ -2,7 +2,7 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-21T12:24:17+05:30",
+ "last_step": "2026-12-21T12:26:19+05:30",
  "last_signal": {
   "asof": "2026-12-21",
   "rv_fcst": 11.928470862293393,
@@ -18,75 +18,8 @@
  "last_iv": null,
  "strategy": "fly_1.0_hold",
  "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
- "data_pending": {
-  "id": "Tf1f17",
-  "kind": "training",
-  "created": "2026-12-21T09:47+05:30",
-  "valid_until": "2026-12-21T14:30",
-  "expiry": "2026-12-29",
-  "td_left": 5,
-  "strategy": "fly_1.0_hold",
-  "lots": 1,
-  "spot": 25611.80078125,
-  "atm_iv": 0.13443496440896396,
-  "credit": 20985.249999999996,
-  "max_loss": 14764.750000000058,
-  "take_profit": 0.8,
-  "stop": 1.01,
-  "gate_open": false,
-  "gate_reason": "no premium (IV 13.4 < RV fcst 13.6)",
-  "signal": {
-   "asof": "2026-12-18",
-   "rv_fcst": 13.617983081782404,
-   "stress": false,
-   "vix": 13.390000343322754,
-   "vix_ch5": -0.10349170559358889,
-   "ret5": -0.007483043035366066,
-   "dd20": -0.01613732741348506,
-   "spot_close": 25728.55078125,
-   "atm_iv": 0.1386730867416293,
-   "spot": 25510.44921875
-  },
-  "legs": [
-   {
-    "cp": "P",
-    "strike": 25100.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 54.2,
-    "bid": 53.82992182200936,
-    "ask": 54.37092606142654
-   },
-   {
-    "cp": "C",
-    "strike": 26150.0,
-    "side": "BUY",
-    "lots": 1,
-    "limit": 43.1,
-    "bid": 42.765157573783895,
-    "ask": 43.265157573783895
-   },
-   {
-    "cp": "P",
-    "strike": 25650.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 214.2,
-    "bid": 213.49151971392703,
-    "ask": 215.63716312813736
-   },
-   {
-    "cp": "C",
-    "strike": 25650.0,
-    "side": "SELL",
-    "lots": 1,
-    "limit": 205.95,
-    "bid": 205.23932341375703,
-    "ask": 207.30203018173447
-   }
-  ]
- },
- "data_last_day": "2026-12-18",
+ "data_pending": null,
+ "data_last_day": "2026-12-21",
  "migrations": [
   "promote:T29839"
  ]

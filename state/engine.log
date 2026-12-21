@@ -555,3 +555,11 @@
 2026-12-18 16:11:15 COMMAND approve CT12ce9 -> crude training trade CT12ce9 opened
 2026-12-21 09:47:00 TRAINING PROPOSAL Tf1f17 fly_1.0_hold exp 2026-12-29 credit Rs 20,985 worst case Rs 14,765 [no premium (IV 13.4 < RV fcst 13.6)]
 2026-12-21 10:01:16 [crude] PROPOSAL CT05cdb (training) exp 2027-01-15 credit Rs 1,962 worst case Rs 4,538 [gates open]
+2026-12-21 12:26:20 FILLED BUY 1x P25100 @ 61.40
+2026-12-21 12:26:21 FILLED BUY 1x C26150 @ 34.67
+2026-12-21 12:26:21 FILLED SELL 1x P25650 @ 237.91
+2026-12-21 12:26:22 FILLED SELL 1x C25650 @ 178.03
+2026-12-21 12:26:19 TRAINING OPENED Tf1f17 fly_1.0_hold exp 2026-12-29 credit Rs 20,792 worst case Rs 14,958 [no premium (IV 13.4 < RV fcst 13.6)]
+2026-12-21 12:26:19 COMMAND approve Tf1f17 -> training trade Tf1f17 opened
+2026-12-21 12:26:19 [crude] OPENED CT05cdb (training) exp 2027-01-15 credit Rs 1,909 worst case Rs 4,591
+2026-12-21 12:26:19 COMMAND approve CT05cdb -> crude training trade CT05cdb opened
