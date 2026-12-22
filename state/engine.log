@@ -564,3 +564,4 @@
 2026-12-21 12:26:19 [crude] OPENED CT05cdb (training) exp 2027-01-15 credit Rs 1,909 worst case Rs 4,591
 2026-12-21 12:26:19 COMMAND approve CT05cdb -> crude training trade CT05cdb opened
 2026-12-22 09:46:56 TRAINING PROPOSAL Tdd825 fly_1.0_hold exp 2026-12-29 credit Rs 18,148 worst case Rs 11,102 [no premium (IV 12.9 < RV fcst 13.6)]
+2026-12-22 10:01:10 [crude] PROPOSAL CTa1d30 (training) exp 2027-01-15 credit Rs 2,011 worst case Rs 4,989 [gates open]
