@@ -1,59 +1,6 @@
 {
  "pending": {
-  "training": {
-   "id": "CT7ba19",
-   "book": "training",
-   "created": "2026-12-23T10:01+05:30",
-   "valid_until": "2026-12-23T22:00",
-   "expiry": "2027-01-15",
-   "td_left": 16,
-   "strategy": "crude condor 0.6/1.5 sigma",
-   "lots": 1,
-   "spot": 7801.202952954103,
-   "atm_iv": 0.39270742599913155,
-   "credit": 2167.0,
-   "max_loss": 4833.000000000007,
-   "gate_open": true,
-   "gate_reason": "gates open",
-   "legs": [
-    {
-     "cp": "P",
-     "strike": 6650.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 27.8,
-     "bid": 26.44948410978914,
-     "ask": 28.44948410978914
-    },
-    {
-     "cp": "C",
-     "strike": 8950.0,
-     "side": "BUY",
-     "lots": 1,
-     "limit": 27.3,
-     "bid": 25.97194686422594,
-     "ask": 27.97194686422594
-    },
-    {
-     "cp": "P",
-     "strike": 7350.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 135.7,
-     "bid": 134.27843277583662,
-     "ask": 138.3681312360144
-    },
-    {
-     "cp": "C",
-     "strike": 8250.0,
-     "side": "SELL",
-     "lots": 1,
-     "limit": 136.1,
-     "bid": 134.73961596535534,
-     "ask": 138.84336061404636
-    }
-   ]
-  },
+  "training": null,
   "main": null
  },
  "positions": [
@@ -137,7 +84,7 @@
    "credit": 3115.218741569205,
    "max_loss": 7884.781258430805,
    "tp_rs": 1869.131244941523,
-   "last_mtm": 1006.8681860165318,
+   "last_mtm": 1004.552982439458,
    "lots": 1
   },
   {
@@ -220,7 +167,7 @@
    "credit": 2212.7551329040894,
    "max_loss": 5287.24486709592,
    "tp_rs": 1327.6530797424537,
-   "last_mtm": 114.35778708018904,
+   "last_mtm": 115.70987564386212,
    "lots": 1
   },
   {
@@ -303,7 +250,7 @@
    "credit": 2316.6081945579294,
    "max_loss": 5683.391805442074,
    "tp_rs": 1389.9649167347577,
-   "last_mtm": -113.7704954189968,
+   "last_mtm": -111.47162143415017,
    "lots": 1
   },
   {
@@ -386,7 +333,7 @@
    "credit": 2201.4373875991228,
    "max_loss": 5298.562612400885,
    "tp_rs": 1320.8624325594735,
-   "last_mtm": -333.6337667723808,
+   "last_mtm": -331.11666941180806,
    "lots": 1
   },
   {
@@ -469,7 +416,7 @@
    "credit": 2237.555828087663,
    "max_loss": 5262.444171912342,
    "tp_rs": 1342.5334968525979,
-   "last_mtm": -739.7457042291392,
+   "last_mtm": -736.7665830630019,
    "lots": 1
   },
   {
@@ -552,7 +499,7 @@
    "credit": 2187.0717238637753,
    "max_loss": 5312.928276136234,
    "tp_rs": 1312.2430343182652,
-   "last_mtm": 133.69499098772962,
+   "last_mtm": 134.7822867836207,
    "lots": 1
   },
   {
@@ -635,7 +582,7 @@
    "credit": 1909.4473423820543,
    "max_loss": 4590.5526576179545,
    "tp_rs": 1145.6684054292325,
-   "last_mtm": -193.17118165743318,
+   "last_mtm": -192.43231943825793,
    "lots": 1
   },
   {
@@ -718,12 +665,95 @@
    "credit": 1973.5893817467477,
    "max_loss": 5026.410618253254,
    "tp_rs": 1184.1536290480485,
-   "last_mtm": -147.29758902257018,
+   "last_mtm": -146.87351533024798,
+   "lots": 1
+  },
+  {
+   "id": "CT7ba19",
+   "book": "training",
+   "expiry": "2027-01-15",
+   "td_left": 16,
+   "strategy": "crude condor 0.6/1.5 sigma",
+   "spot": 7801.202952954103,
+   "atm_iv": 0.39270742599913155,
+   "gate_open": true,
+   "gate_reason": "gates open",
+   "opened": "2026-12-23T16:58+05:30",
+   "fills": [
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 6650.0,
+      "expiry": "2027-01-15",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 44.8,
+      "bid": 42.702714098826824,
+      "ask": 44.702714098826824,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-6650-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 44.702714098826824
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 8950.0,
+      "expiry": "2027-01-15",
+      "side": "BUY",
+      "lots": 1,
+      "limit_price": 13.8,
+      "bid": 11.700718071222628,
+      "ask": 13.700718071222628,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-8950-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 13.700718071222628
+    },
+    {
+     "leg": {
+      "cp": "P",
+      "strike": 7350.0,
+      "expiry": "2027-01-15",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 199.5,
+      "bid": 199.52342117856648,
+      "ask": 205.600276645934,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-7350-P",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 199.52342117856648
+    },
+    {
+     "leg": {
+      "cp": "C",
+      "strike": 8250.0,
+      "expiry": "2027-01-15",
+      "side": "SELL",
+      "lots": 1,
+      "limit_price": 76.8,
+      "bid": 76.86495216575553,
+      "ask": 79.2060166987227,
+      "security_id": "SYN-CRUDEOILM-2027-01-15-8250-C",
+      "underlying": "CRUDEOILM",
+      "lot_size": 10
+     },
+     "price": 76.86495216575553
+    }
+   ],
+   "credit": 2179.849411742726,
+   "max_loss": 4820.150588257282,
+   "tp_rs": 1307.9096470456354,
+   "last_mtm": -123.3292790951144,
    "lots": 1
   }
  ],
  "last_day": {
-  "training": "2026-12-22",
+  "training": "2026-12-23",
   "main": "2026-12-03"
  },
  "paused": false,
@@ -739,7 +769,7 @@
   "stress": false,
   "stress_reasons": []
  },
- "last_step": "2026-12-23T16:56:28+05:30",
+ "last_step": "2026-12-23T16:58:30+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)",
   "training": "training: no proposal (no options expiry 5-60 trading days out)"
