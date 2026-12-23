@@ -573,3 +573,5 @@
 2026-12-22 10:47:59 COMMAND approve Tdd825 -> training trade Tdd825 opened
 2026-12-22 10:47:59 [crude] OPENED CTa1d30 (training) exp 2027-01-15 credit Rs 1,974 worst case Rs 5,026
 2026-12-22 10:47:59 COMMAND approve CTa1d30 -> crude training trade CTa1d30 opened
+2026-12-23 09:16:30 GOVERNOR BLOCKED: outside entry window 09:45-14:30
+2026-12-23 09:16:30 training: no proposal (outside entry window 09:45-14:30)
