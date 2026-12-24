@@ -607,3 +607,4 @@
 2026-12-23 16:58:30 [crude] OPENED CT7ba19 (training) exp 2027-01-15 credit Rs 2,180 worst case Rs 4,820
 2026-12-23 16:58:30 COMMAND approve CT7ba19 -> crude training trade CT7ba19 opened
 2026-12-24 09:45:26 TRAINING PROPOSAL T75a67 fly_1.0_hold exp 2026-12-29 credit Rs 13,062 worst case Rs 9,688 [no premium (IV 12.1 < RV fcst 14.2)]
+2026-12-24 10:01:42 [crude] PROPOSAL CT4434a (training) exp 2027-01-15 credit Rs 1,866 worst case Rs 4,634 [gates open]
