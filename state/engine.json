@@ -2,10 +2,10 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-26T04:30:35+05:30",
+ "last_step": "2026-12-26T04:31:12+05:30",
  "last_signal": {
   "asof": "2026-12-24",
-  "rv_fcst": 12.1367933902679,
+  "rv_fcst": 12.136793390267911,
   "stress": false,
   "vix": 12.65999984741211,
   "vix_ch5": -0.11197367282631854,
