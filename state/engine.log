@@ -611,3 +611,4 @@
 2026-12-24 14:30:13 training proposal T75a67 expired unapproved
 2026-12-24 17:45:57 [crude] OPENED CT4434a (training) exp 2027-01-15 credit Rs 1,828 worst case Rs 4,672
 2026-12-24 17:45:57 COMMAND approve CT4434a -> crude training trade CT4434a opened
+2026-12-25 19:03:33 command channel error: URLError(TimeoutError('timed out'))
