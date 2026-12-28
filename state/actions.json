@@ -1,12 +1,5 @@
 [
  {
-  "ts": "2026-12-09T15:05:24+05:30",
-  "cmd": "approve",
-  "arg": "CTa091f",
-  "result": "no matching crude proposal",
-  "issue": 31
- },
- {
   "ts": "2026-12-11T12:55:58+05:30",
   "cmd": "approve",
   "arg": "T3da42",
@@ -103,5 +96,12 @@
   "arg": "CT4434a",
   "result": "crude training trade CT4434a opened",
   "issue": 45
+ },
+ {
+  "ts": "2026-12-28T16:10:36+05:30",
+  "cmd": "approve",
+  "arg": "CTf8366",
+  "result": "crude training trade CTf8366 opened",
+  "issue": 46
  }
 ]
