@@ -614,3 +614,4 @@
 2026-12-25 19:03:33 command channel error: URLError(TimeoutError('timed out'))
 2026-12-28 09:45:05 TRAINING PROPOSAL T81e0e fly_1.0_hold exp 2027-01-05 credit Rs 21,794 worst case Rs 13,956 [gates open]
 2026-12-28 10:00:04 [crude] PROPOSAL CTf8366 (training) exp 2027-01-15 credit Rs 1,635 worst case Rs 3,865 [gates open]
+2026-12-28 14:32:00 training proposal T81e0e expired unapproved
