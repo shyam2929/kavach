@@ -925,17 +925,17 @@
  "paused": false,
  "signal": {
   "asof": "2026-12-28",
-  "ovx": 37.47999954223633,
-  "ovx_ch5": -0.010087716745777853,
-  "ret5": 0.0004970921849953902,
-  "dd20": -0.07246252975761192,
-  "wti": 80.26000213623047,
-  "inr": 93.4800033569336,
-  "mcx": 7502.705269122322,
+  "ovx": 37.470001220703125,
+  "ovx_ch5": -0.010354516518712716,
+  "ret5": -0.0022793908542440774,
+  "dd20": -0.07503424999110853,
+  "wti": 80.58999633789062,
+  "inr": 92.83910369873047,
+  "mcx": 7481.9030270937365,
   "stress": false,
   "stress_reasons": []
  },
- "last_step": "2026-12-29T07:31:40+05:30",
+ "last_step": "2026-12-29T07:32:21+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)",
   "training": "training: no proposal (no options expiry 5-60 trading days out)"
