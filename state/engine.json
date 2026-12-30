@@ -2,7 +2,7 @@
  "entered_cycle": "2026-12-08",
  "paused": false,
  "pending": null,
- "last_step": "2026-12-30T09:43:08+05:30",
+ "last_step": "2026-12-30T09:45:11+05:30",
  "last_signal": {
   "asof": "2026-12-28",
   "rv_fcst": 12.040014245858513,
@@ -12,13 +12,80 @@
   "ret5": -0.013220289217056092,
   "dd20": -0.02905867631552339,
   "spot_close": 25390.650390625,
-  "atm_iv": 0.11965417344702847,
-  "spot": 25478.44921875
+  "atm_iv": 0.11966853785039902,
+  "spot": 25477.69921875
  },
  "last_iv": null,
  "strategy": "fly_1.0_hold",
- "last_reason": "training: no proposal (outside entry window 09:45-14:30)",
- "data_pending": null,
+ "last_reason": "no trade: no edge: ATM IV 12.0 < forecast RV 12.0",
+ "data_pending": {
+  "id": "Tb65ca",
+  "kind": "training",
+  "created": "2026-12-30T09:45+05:30",
+  "valid_until": "2026-12-30T14:30",
+  "expiry": "2027-01-05",
+  "td_left": 3,
+  "strategy": "fly_1.0_hold",
+  "lots": 1,
+  "spot": 25477.69921875,
+  "atm_iv": 0.11966853785039902,
+  "credit": 15499.25,
+  "max_loss": 10500.750000000116,
+  "take_profit": 0.8,
+  "stop": 1.01,
+  "gate_open": false,
+  "gate_reason": "no premium (IV 12.0 < RV fcst 12.0)",
+  "signal": {
+   "asof": "2026-12-28",
+   "rv_fcst": 12.040014245858513,
+   "stress": false,
+   "vix": 12.949999809265137,
+   "vix_ch5": -0.0334124119263306,
+   "ret5": -0.013220289217056092,
+   "dd20": -0.02905867631552339,
+   "spot_close": 25390.650390625,
+   "atm_iv": 0.11966853785039902,
+   "spot": 25477.69921875
+  },
+  "legs": [
+   {
+    "cp": "P",
+    "strike": 25100.0,
+    "side": "BUY",
+    "lots": 1,
+    "limit": 39.5,
+    "bid": 39.17407074057777,
+    "ask": 39.67407074057777
+   },
+   {
+    "cp": "C",
+    "strike": 25900.0,
+    "side": "BUY",
+    "lots": 1,
+    "limit": 24.9,
+    "bid": 24.570465531285198,
+    "ask": 25.070465531285198
+   },
+   {
+    "cp": "P",
+    "strike": 25500.0,
+    "side": "SELL",
+    "lots": 1,
+    "limit": 153.2,
+    "bid": 152.6784752378763,
+    "ask": 154.2129322754429
+   },
+   {
+    "cp": "C",
+    "strike": 25500.0,
+    "side": "SELL",
+    "lots": 1,
+    "limit": 149.65,
+    "bid": 149.15989106082606,
+    "ask": 150.65898544334692
+   }
+  ]
+ },
  "data_last_day": "2026-12-29",
  "migrations": [
   "promote:T29839"
