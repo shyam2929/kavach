@@ -653,3 +653,5 @@
 2026-12-30 09:43:08 training: no proposal (outside entry window 09:45-14:30)
 2026-12-30 09:45:11 no trade: no edge: ATM IV 12.0 < forecast RV 12.0
 2026-12-30 09:45:11 TRAINING PROPOSAL Tb65ca fly_1.0_hold exp 2027-01-05 credit Rs 15,499 worst case Rs 10,501 [no premium (IV 12.0 < RV fcst 12.0)]
+2026-12-30 09:59:33 PROPOSAL 6b643d fly_1.0_hold x1 credit Rs 15,119 worst case Rs 10,881
+2026-12-30 09:59:33 training proposal Tb65ca replaced by main proposal 6b643d (same trade; gates now open)
