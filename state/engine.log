@@ -647,3 +647,5 @@
 2026-12-30 09:36:57 training: no proposal (outside entry window 09:45-14:30)
 2026-12-30 09:39:00 no trade: no edge: ATM IV 12.0 < forecast RV 12.0
 2026-12-30 09:39:00 training: no proposal (outside entry window 09:45-14:30)
+2026-12-30 09:41:04 no trade: no edge: ATM IV 11.9 < forecast RV 12.0
+2026-12-30 09:41:04 training: no proposal (outside entry window 09:45-14:30)
