@@ -659,3 +659,4 @@
 2026-12-30 14:31:21 proposal 6b643d expired unapproved
 2026-12-30 22:00:08 [crude] training proposal CT0ba3a lapsed
 2026-12-31 09:16:23 training: no proposal (outside entry window 09:45-14:30)
+2026-12-31 09:45:00 TRAINING PROPOSAL Tc53e1 fly_1.0_hold exp 2027-01-05 credit Rs 13,257 worst case Rs 9,493 [no premium (IV 12.6 < RV fcst 14.2)]
