@@ -980,17 +980,17 @@
   "asof": "2026-12-31",
   "ovx": 44.849998474121094,
   "ovx_ch5": 0.16468529273829838,
-  "ret5": 0.0034098800694796053,
-  "dd20": -0.06371336640958591,
+  "ret5": 0.002394936794149805,
+  "dd20": -0.06466316215619383,
   "wti": 80.87000274658203,
-  "inr": 93.6500015258789,
-  "mcx": 7573.475880615239,
+  "inr": 93.55500030517578,
+  "mcx": 7565.793131636048,
   "stress": true,
   "stress_reasons": [
    "OVX +16% in 5 days"
   ]
  },
- "last_step": "2027-01-01T16:59:55+05:30",
+ "last_step": "2027-01-01T17:00:31+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)",
   "training": "training: no proposal (no options expiry 5-60 trading days out)"
