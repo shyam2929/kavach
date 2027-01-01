@@ -663,3 +663,4 @@
 2026-12-31 10:01:18 [crude] PROPOSAL CT0bfeb (training) exp 2027-01-15 credit Rs 1,520 worst case Rs 3,980 [stress: crude -6.2% in 5 days]
 2026-12-31 14:30:42 training proposal Tc53e1 expired unapproved
 2026-12-31 22:01:12 [crude] training proposal CT0bfeb lapsed
+2027-01-01 10:00:56 [crude] PROPOSAL CTbe55d (training) exp 2027-01-15 credit Rs 1,787 worst case Rs 4,213 [stress: OVX +16% in 5 days]
