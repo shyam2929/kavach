@@ -990,7 +990,7 @@
    "OVX +20% in 5 days"
   ]
  },
- "last_step": "2027-01-02T17:28:12+05:30",
+ "last_step": "2027-01-02T17:43:13+05:30",
  "last_reason": {
   "main": "main: no proposal (no options expiry 12-30 trading days out)",
   "training": "training: no proposal (no options expiry 5-60 trading days out)"
